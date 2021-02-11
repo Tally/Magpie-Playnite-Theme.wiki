@@ -1,0 +1,1 @@
+Here are write-ups for reference by other developers related to implementation and use of my theme.
