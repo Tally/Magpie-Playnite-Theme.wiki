@@ -1,1 +1,1 @@
-Welcome to the Magpie-Playnite-Theme wiki!
+Here are write-ups for reference by other developers related to implementation and use of my theme.
